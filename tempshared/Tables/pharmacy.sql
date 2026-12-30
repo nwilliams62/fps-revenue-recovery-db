@@ -1,0 +1,17 @@
+CREATE TABLE [tempshared].[pharmacy] (
+    [pharmacyid]           BIGINT         NULL,
+    [providerid]           BIGINT         NULL,
+    [ncpdp]                NVARCHAR (MAX) NULL,
+    [pharmacyname]         NVARCHAR (MAX) NULL,
+    [isactive]             BIT            NULL,
+    [createddateutc]       DATETIME2 (7)  NULL,
+    [revrec_created_date]  DATETIME2 (7)  NULL,
+    [revrec_modified_date] NVARCHAR (MAX) NULL,
+    [revrec_modified_by]   NVARCHAR (MAX) NULL,
+    [revrec_batch_id]      BIGINT         NULL,
+    [revrec_source_id]     BIGINT         NULL,
+    [revrec_sha2_hash]     BIGINT         NULL,
+    [revrec_created_by]    NVARCHAR (MAX) NULL
+);
+GO
+

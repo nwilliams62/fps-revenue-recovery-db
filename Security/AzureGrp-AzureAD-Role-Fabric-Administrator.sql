@@ -1,0 +1,4 @@
+CREATE USER [AzureGrp-AzureAD-Role-Fabric-Administrator]
+    WITH SID = 0x03A47D25F1A7E344B49C035834CA48A6, TYPE = X;
+GO
+

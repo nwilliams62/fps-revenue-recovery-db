@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "meRU9Q6GSZw=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\fps-revenue-recovery-db.sqlproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nel01601\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.0\\microsoft.netframework.referenceassemblies.1.0.0.nupkg.sha512",
+    "C:\\Users\\nel01601\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net45\\1.0.0\\microsoft.netframework.referenceassemblies.net45.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

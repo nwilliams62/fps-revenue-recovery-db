@@ -1,0 +1,4 @@
+CREATE USER [AzureGrp-FPS-AI-RevenueRecovery-Developers]
+    WITH SID = 0xC22675DD268A134288C1513A2FE4E986, TYPE = X;
+GO
+

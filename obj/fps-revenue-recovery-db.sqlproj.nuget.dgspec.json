@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "restore": {
+    "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\fps-revenue-recovery-db.sqlproj": {}
+  },
+  "projects": {
+    "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\fps-revenue-recovery-db.sqlproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\fps-revenue-recovery-db.sqlproj",
+        "projectName": "fps-revenue-recovery-db",
+        "projectPath": "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\fps-revenue-recovery-db.sqlproj",
+        "packagesPath": "C:\\Users\\nel01601\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\nel01601\\OneDrive - M Health Fairview\\Documents\\RevRec\\fps-revenue-recovery-db\\fps-revenue-recovery-db\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "configFilePaths": [
+          "C:\\Users\\nel01601\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net45"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net45": {
+            "framework": "net45",
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net45": {
+          "framework": "net45",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.0, )"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../source/fps-revenue-recovery-app"
+		},
+		{
+			"name": "fps-revenue-recovery-db",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}

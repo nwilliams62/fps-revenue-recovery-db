@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>fps-revenue-recovery-db</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{8FD257B2-B2FA-47BA-87BF-2887117C0013}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.SqlAzureV12DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>fps-revenue-recovery-db</RootNamespace>
+    <AssemblyName>fps-revenue-recovery-db</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(NetCoreBuild)' == 'true'" Project="$(NETCoreTargetsPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(NetCoreBuild)' != 'true' AND '$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(NetCoreBuild)' != 'true' AND '$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <PackageReference Condition="'$(NetCoreBuild)' == 'true'" Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.0" PrivateAssets="All" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".vscode\tasks.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="fps\Tables\auditevent.sql" />
+    <Build Include="fps\Tables\case.sql" />
+    <Build Include="fps\Tables\caseclosurerequest.sql" />
+    <Build Include="fps\Tables\casenote.sql" />
+    <Build Include="fps\Tables\claim.sql" />
+    <Build Include="fps\Tables\claimcorrection.sql" />
+    <Build Include="fps\Tables\claimdetail.sql" />
+    <Build Include="fps\Tables\claimwriteoff.sql" />
+    <Build Include="fps\Tables\clientpayeranalystmapping.sql" />
+    <Build Include="fps\Tables\closurereason.sql" />
+    <Build Include="fps\Tables\contract.sql" />
+    <Build Include="fps\Tables\contractrate.sql" />
+    <Build Include="fps\Tables\contractversion.sql" />
+    <Build Include="fps\Tables\emailattachment.sql" />
+    <Build Include="fps\Tables\emailmessage.sql" />
+    <Build Include="fps\Tables\patient.sql" />
+    <Build Include="fps\Tables\payerplan.sql" />
+    <Build Include="fps\Tables\pharmacymap.sql" />
+    <Build Include="fps\Tables\prescription.sql" />
+    <Build Include="fps\Tables\receipt.sql" />
+    <Build Include="fps\Tables\receiptapplication.sql" />
+    <Build Include="fps\Tables\unmatchedclaim.sql" />
+    <Build Include="fps\Tables\unmatchedclaimcandidate.sql" />
+    <Build Include="fps\Tables\unmatchedclaimresolution.sql" />
+    <Build Include="Security\fps.sql" />
+    <Build Include="Security\shared.sql" />
+    <Build Include="shared\Tables\appuser.sql" />
+    <Build Include="shared\Tables\auditevent.sql" />
+    <Build Include="shared\Tables\carrier.sql" />
+    <Build Include="shared\Tables\carriergroup.sql" />
+    <Build Include="shared\Tables\client.sql" />
+    <Build Include="shared\Tables\drug.sql" />
+    <Build Include="shared\Tables\emailtemplate.sql" />
+    <Build Include="shared\Tables\messagecatalogue.sql" />
+    <Build Include="shared\Tables\payer.sql" />
+    <Build Include="shared\Tables\pharmacy.sql" />
+    <Build Include="shared\Tables\provider.sql" />
+    <Build Include="shared\Tables\userclientaccess.sql" />
+  </ItemGroup>
+  <Target Name="BeforeBuild">
+    <Delete Files="$(BaseIntermediateOutputPath)\project.assets.json" />
+  </Target>
+</Project>

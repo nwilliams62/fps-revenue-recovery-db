@@ -1,0 +1,30 @@
+CREATE TABLE [temp].[case] (
+    [caseid]                      BIGINT          NULL,
+    [claimid]                     BIGINT          NULL,
+    [casestatus]                  NVARCHAR (MAX)  NULL,
+    [assignedtouserid]            INT             NULL,
+    [discrepancyamountatcreation] DECIMAL (19, 4) NULL,
+    [filingdeadlinedate]          DATE            NULL,
+    [isoverpayment]               BIT             NULL,
+    [expectedreimbursement]       DECIMAL (19, 4) NULL,
+    [expectedreimbursementsource] NVARCHAR (MAX)  NULL,
+    [billingstate]                NVARCHAR (MAX)  NULL,
+    [escalationstatus]            NVARCHAR (MAX)  NULL,
+    [escalatedbyuserid]           INT             NULL,
+    [escalatedatutc]              DATETIME        NULL,
+    [openedatutc]                 DATETIME        NULL,
+    [closedatutc]                 DATETIME        NULL,
+    [closedbyuserid]              INT             NULL,
+    [closurereasoncode]           NVARCHAR (MAX)  NULL,
+    [createddateutc]              DATETIME        NULL,
+    [modifieddateutc]             DATETIME        NULL,
+    [revrec_created_date]         DATETIME        NULL,
+    [revrec_modified_date]        DATETIME        NULL,
+    [revrec_created_by]           NVARCHAR (MAX)  NULL,
+    [revrec_modified_by]          NVARCHAR (MAX)  NULL,
+    [revrec_batch_id]             BIGINT          NULL,
+    [revrec_source_id]            INT             NULL,
+    [revrec_sha2_hash]            VARBINARY (MAX) NULL
+);
+GO
+

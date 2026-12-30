@@ -1,0 +1,10 @@
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\bin\Debug\fps-revenue-recovery-db.dacpac
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\bin\Debug\fps-revenue-recovery-db.dll
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\bin\Debug\fps-revenue-recovery-db.pdb
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\fps-revenue-recovery-db.sqlproj.AssemblyReference.cache
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\Model.xml
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\refactor.xml
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\postdeploy.sql
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\predeploy.sql
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\fps-revenue-recovery-db.dll
+c:\Users\nel01601\OneDrive - M Health Fairview\Documents\RevRec\fps-revenue-recovery-db\fps-revenue-recovery-db\obj\Debug\fps-revenue-recovery-db.pdb

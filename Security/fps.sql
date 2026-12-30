@@ -1,0 +1,4 @@
+CREATE SCHEMA [fps]
+    AUTHORIZATION [dbo];
+GO
+

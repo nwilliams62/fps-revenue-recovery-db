@@ -1,0 +1,4 @@
+CREATE USER [fps-sql-dev-pdmp-cus-id]
+    WITH SID = 0x0EC261233D60FD4687991DE9F4C43509, TYPE = E;
+GO
+
